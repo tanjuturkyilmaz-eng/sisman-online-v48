@@ -1,0 +1,17 @@
+# Render Blueprint — ŞİŞMAN v4.8 (ücretsiz plan, önceki sürümlerden ayrı servis)
+services:
+  - type: web
+    name: sisman-online-v48
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      # v4.8: ilçe odalarının davet kodları (kaynakta tutulmaz), ör. KADIKOY=ABC234,TAKSIM=DEF567,BAKIRKOY=GHJ89K
+      - key: ODA_KODLARI
+        sync: false

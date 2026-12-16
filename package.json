@@ -1,0 +1,14 @@
+{
+  "name": "sisman-online-v48",
+  "version": "4.8.0",
+  "private": true,
+  "type": "module",
+  "description": "ŞİŞMAN v4.8 — dört kişilik katlamalı 51 Okey (online)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
